@@ -114,8 +114,8 @@
           "execs": [
             "broot"
           ],
-          "version": "1.62.0",
-          "last_release": "2026-11-01"
+          "version": "1.63.0",
+          "last_release": "2026-12-12"
         },
         "yazi-fm": {
           "description": "Blazing fast terminal file manager written in Rust, based on async I/O",
@@ -256,8 +256,8 @@
           "execs": [
             "jql"
           ],
-          "version": "9.0.5",
-          "last_release": "2026-11-15"
+          "version": "9.0.6",
+          "last_release": "2026-12-07"
         },
         "jaq": {
           "description": "A clone of jq — a JSON data processing tool",
@@ -344,8 +344,8 @@
           "execs": [
             "atuin"
           ],
-          "version": "18.26.0",
-          "last_release": "2026-12-03"
+          "version": "18.28.0",
+          "last_release": "2026-12-12"
         },
         "zoxide": {
           "description": "A smarter `cd` command — jump to frecent directories",
@@ -414,8 +414,8 @@
           "execs": [
             "onefetch"
           ],
-          "version": "3.3.0",
-          "last_release": "2026-11-21"
+          "version": "3.4.0",
+          "last_release": "2026-12-12"
         },
         "jj-cli": {
           "description": "Jujutsu — a Git-compatible VCS that is both simple and powerful",
@@ -466,8 +466,8 @@
           "execs": [
             "watchexec"
           ],
-          "version": "2.8.0",
-          "last_release": "2026-10-06",
+          "version": "2.9.1",
+          "last_release": "2026-12-12",
           "examples": [
             {
               "cmd": "cargo install watchexec-cli",
@@ -485,8 +485,8 @@
           "execs": [
             "bacon"
           ],
-          "version": "3.26.0",
-          "last_release": "2026-09-26"
+          "version": "3.27.0",
+          "last_release": "2026-12-12"
         },
         "mask": {
           "description": "A CLI task runner defined by a simple markdown file",
@@ -557,8 +557,8 @@
           "execs": [
             "cargo-expand"
           ],
-          "version": "1.0.129",
-          "last_release": "2026-12-01"
+          "version": "1.0.130",
+          "last_release": "2026-12-09"
         },
         "cargo-outdated": {
           "description": "Displays when Rust dependencies are out of date",
@@ -621,8 +621,8 @@
           "execs": [
             "cargo-nextest"
           ],
-          "version": "0.9.152",
-          "last_release": "2026-11-13",
+          "version": "0.9.154",
+          "last_release": "2026-12-14",
           "examples": [
             {
               "cmd": "cargo install cargo-nextest",
@@ -683,8 +683,8 @@
           "execs": [
             "cargo-generate"
           ],
-          "version": "0.26.0",
-          "last_release": "2026-10-30"
+          "version": "0.26.1",
+          "last_release": "2026-12-08"
         },
         "cargo-gpu": {
           "description": "Compile Rust GPU shaders to SPIR-V and manage the experimental rust-gpu toolchain",
@@ -734,8 +734,8 @@
           "execs": [
             "cargo-binstall"
           ],
-          "version": "1.29.0",
-          "last_release": "2026-11-28"
+          "version": "1.30.0",
+          "last_release": "2026-12-12"
         },
         "cargo-update": {
           "description": "Cargo subcommand for checking and applying updates to installed executables",
@@ -770,8 +770,8 @@
           "execs": [
             "cargo-hack"
           ],
-          "version": "0.6.47",
-          "last_release": "2026-12-03"
+          "version": "0.6.48",
+          "last_release": "2026-12-09"
         },
         "cargo-llvm-cov": {
           "description": "Cargo subcommand to easily use LLVM source-based code coverage",
@@ -927,8 +927,8 @@
               "description": "Build for ARM64 Linux with a minimum glibc version of 2.17 (requires Zig and the Rust target)"
             }
           ],
-          "version": "0.24.1",
-          "last_release": "2026-11-04"
+          "version": "0.25.0",
+          "last_release": "2026-12-13"
         },
         "cargo-workspaces": {
           "description": "A tool for managing cargo workspaces and their crates",
@@ -960,8 +960,8 @@
               "description": "Check dependencies against the project audit policy and trusted audits"
             }
           ],
-          "version": "0.10.3",
-          "last_release": "2026-10-22"
+          "version": "0.10.5",
+          "last_release": "2026-12-11"
         }
       }
     },
