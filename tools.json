@@ -317,8 +317,8 @@
           "execs": [
             "starship"
           ],
-          "version": "1.28.0",
-          "last_release": "2026-12-06"
+          "version": "1.28.1",
+          "last_release": "2026-12-19"
         },
         "nu": {
           "description": "Nushell — a new type of shell where data is structured",
@@ -326,8 +326,8 @@
           "execs": [
             "nu"
           ],
-          "version": "0.117.0",
-          "last_release": "2026-11-10"
+          "version": "0.118.0",
+          "last_release": "2026-12-19"
         },
         "zellij": {
           "description": "A terminal workspace with batteries included — multiplexer alternative to tmux",
@@ -344,8 +344,8 @@
           "execs": [
             "atuin"
           ],
-          "version": "18.28.0",
-          "last_release": "2026-12-12"
+          "version": "18.29.0",
+          "last_release": "2026-12-18"
         },
         "zoxide": {
           "description": "A smarter `cd` command — jump to frecent directories",
@@ -386,8 +386,8 @@
           "execs": [
             "delta"
           ],
-          "version": "0.23.0",
-          "last_release": "2026-11-28",
+          "version": "0.25.0",
+          "last_release": "2026-12-18",
           "examples": [
             {
               "cmd": "cargo install git-delta",
@@ -414,8 +414,8 @@
           "execs": [
             "onefetch"
           ],
-          "version": "3.4.0",
-          "last_release": "2026-12-12"
+          "version": "3.5.0",
+          "last_release": "2026-12-19"
         },
         "jj-cli": {
           "description": "Jujutsu — a Git-compatible VCS that is both simple and powerful",
@@ -457,8 +457,8 @@
           "execs": [
             "just"
           ],
-          "version": "1.59.0",
-          "last_release": "2026-10-15"
+          "version": "1.60.0",
+          "last_release": "2026-12-20"
         },
         "watchexec-cli": {
           "description": "Executes commands in response to file modifications",
@@ -503,8 +503,8 @@
           "execs": [
             "sccache"
           ],
-          "version": "0.21.0",
-          "last_release": "2026-12-04"
+          "version": "0.22.0",
+          "last_release": "2026-12-19"
         }
       }
     },
@@ -674,8 +674,8 @@
           "execs": [
             "cargo-tarpaulin"
           ],
-          "version": "0.38.1",
-          "last_release": "2026-12-07"
+          "version": "0.39.0",
+          "last_release": "2026-12-20"
         },
         "cargo-generate": {
           "description": "A developer tool to help you get up and running quickly with a new Rust project",
@@ -734,8 +734,8 @@
           "execs": [
             "cargo-binstall"
           ],
-          "version": "1.30.0",
-          "last_release": "2026-12-12"
+          "version": "1.31.0",
+          "last_release": "2026-12-20"
         },
         "cargo-update": {
           "description": "Cargo subcommand for checking and applying updates to installed executables",
@@ -927,8 +927,8 @@
               "description": "Build for ARM64 Linux with a minimum glibc version of 2.17 (requires Zig and the Rust target)"
             }
           ],
-          "version": "0.25.0",
-          "last_release": "2026-12-13"
+          "version": "0.25.1",
+          "last_release": "2026-12-19"
         },
         "cargo-workspaces": {
           "description": "A tool for managing cargo workspaces and their crates",
