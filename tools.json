@@ -21,7 +21,16 @@
             }
           ],
           "version": "16.0.0",
-          "last_release": "2026-11-22"
+          "last_release": "2026-11-22",
+          "metrics": {
+            "first_release": "2016-09-14",
+            "downloads": 51698,
+            "license": "Unlicense OR MIT",
+            "stars": 71306,
+            "contributors": 543,
+            "open_prs": 28,
+            "labels": []
+          }
         },
         "bat": {
           "description": "A `cat(1)` clone with syntax highlighting and Git integration",
@@ -30,7 +39,16 @@
             "bat"
           ],
           "version": "0.27.0",
-          "last_release": "2026-11-28"
+          "last_release": "2026-11-28",
+          "metrics": {
+            "first_release": "2018-04-22",
+            "downloads": 330827,
+            "license": "MIT OR Apache-2.0",
+            "stars": 61959,
+            "contributors": 560,
+            "open_prs": 305,
+            "labels": []
+          }
         },
         "sd": {
           "description": "An intuitive find & replace CLI — an alternative to `sed`",
@@ -39,7 +57,18 @@
             "sd"
           ],
           "version": "1.0.0",
-          "last_release": "2023-11-08"
+          "last_release": "2023-11-08",
+          "metrics": {
+            "first_release": "2018-12-24",
+            "downloads": 2725,
+            "license": "MIT",
+            "stars": 7542,
+            "contributors": 37,
+            "open_prs": 29,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "hyperfine": {
           "description": "A command-line benchmarking tool with statistical analysis",
@@ -54,7 +83,16 @@
             }
           ],
           "version": "2.0.0",
-          "last_release": "2026-10-07"
+          "last_release": "2026-10-07",
+          "metrics": {
+            "first_release": "2018-01-13",
+            "downloads": 43125,
+            "license": "MIT OR Apache-2.0",
+            "stars": 29543,
+            "contributors": 135,
+            "open_prs": 67,
+            "labels": []
+          }
         },
         "tokei": {
           "description": "Count lines of code across a codebase, grouped by language",
@@ -63,7 +101,16 @@
             "tokei"
           ],
           "version": "15.0.0",
-          "last_release": "2026-09-06"
+          "last_release": "2026-09-06",
+          "metrics": {
+            "first_release": "2015-10-27",
+            "downloads": 335422,
+            "license": "MIT OR Apache-2.0",
+            "stars": 15248,
+            "contributors": 329,
+            "open_prs": 119,
+            "labels": []
+          }
         },
         "tealdeer": {
           "description": "A very fast implementation of `tldr` in Rust",
@@ -82,7 +129,16 @@
               "cmd": "tldr tar",
               "description": "Show practical examples for tar"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2016-04-16",
+            "downloads": 2012,
+            "license": "MIT OR Apache-2.0",
+            "stars": 6745,
+            "contributors": 86,
+            "open_prs": 1,
+            "labels": []
+          }
         },
         "grex": {
           "description": "Generate regular expressions from user-provided test cases",
@@ -91,7 +147,18 @@
             "grex"
           ],
           "version": "1.4.6",
-          "last_release": "2025-11-14"
+          "last_release": "2025-11-14",
+          "metrics": {
+            "first_release": "2019-10-05",
+            "downloads": 31362,
+            "license": "Apache-2.0",
+            "stars": 8330,
+            "contributors": 10,
+            "open_prs": 15,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "coreutils": {
           "description": "Cross-platform Rust rewrite of the GNU coreutils",
@@ -100,7 +167,16 @@
             "coreutils"
           ],
           "version": "0.13.0",
-          "last_release": "2026-11-20"
+          "last_release": "2026-11-20",
+          "metrics": {
+            "first_release": "2019-09-28",
+            "downloads": 3363,
+            "license": "MIT",
+            "stars": 24537,
+            "contributors": 1179,
+            "open_prs": 703,
+            "labels": []
+          }
         }
       }
     },
@@ -115,7 +191,16 @@
             "broot"
           ],
           "version": "1.63.0",
-          "last_release": "2026-12-12"
+          "last_release": "2026-12-12",
+          "metrics": {
+            "first_release": "2019-01-07",
+            "downloads": 1158,
+            "license": "MIT",
+            "stars": 13300,
+            "contributors": 132,
+            "open_prs": 7,
+            "labels": []
+          }
         },
         "yazi-fm": {
           "description": "Blazing fast terminal file manager written in Rust, based on async I/O",
@@ -130,7 +215,17 @@
               "cmd": "cargo binstall yazi-fm yazi-cli",
               "description": "Install the file manager and its companion CLI"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2023-10-22",
+            "downloads": 580,
+            "license": "MIT",
+            "stars": 44266,
+            "contributors": 191,
+            "open_prs": 13,
+            "shared_repo": true,
+            "labels": []
+          }
         },
         "xplr": {
           "description": "A hackable, minimal, fast TUI file explorer",
@@ -139,7 +234,16 @@
             "xplr"
           ],
           "version": "1.2.2",
-          "last_release": "2026-10-25"
+          "last_release": "2026-10-25",
+          "metrics": {
+            "first_release": "2021-03-01",
+            "downloads": 99,
+            "license": "MIT",
+            "stars": 4871,
+            "contributors": 41,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "nomino": {
           "description": "Batch rename utility for developers",
@@ -148,7 +252,18 @@
             "nomino"
           ],
           "version": "1.6.4",
-          "last_release": "2025-08-07"
+          "last_release": "2025-08-07",
+          "metrics": {
+            "first_release": "2020-04-18",
+            "downloads": 37,
+            "license": "MIT OR Apache-2.0",
+            "stars": 715,
+            "contributors": 4,
+            "open_prs": 0,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "felix": {
           "description": "A tui file manager with Vim-like key mapping",
@@ -157,7 +272,18 @@
             "fx"
           ],
           "version": "2.16.1",
-          "last_release": "2025-04-12"
+          "last_release": "2025-04-12",
+          "metrics": {
+            "first_release": "2021-11-10",
+            "downloads": 57,
+            "license": "MIT",
+            "stars": 926,
+            "contributors": 18,
+            "open_prs": 7,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "fd-find": {
           "description": "A simple, fast and user-friendly alternative to `find`",
@@ -172,7 +298,16 @@
             }
           ],
           "version": "10.5.2",
-          "last_release": "2026-11-07"
+          "last_release": "2026-11-07",
+          "metrics": {
+            "first_release": "2017-09-09",
+            "downloads": 6681,
+            "license": "MIT OR Apache-2.0",
+            "stars": 45550,
+            "contributors": 263,
+            "open_prs": 65,
+            "labels": []
+          }
         },
         "eza": {
           "description": "A modern, maintained replacement for `ls`",
@@ -181,7 +316,16 @@
             "eza"
           ],
           "version": "0.23.5",
-          "last_release": "2026-07-19"
+          "last_release": "2026-07-19",
+          "metrics": {
+            "first_release": "2023-07-30",
+            "downloads": 8097,
+            "license": "EUPL-1.2",
+            "stars": 24408,
+            "contributors": 322,
+            "open_prs": 223,
+            "labels": []
+          }
         },
         "du-dust": {
           "description": "A more intuitive version of `du` in Rust",
@@ -200,7 +344,16 @@
               "cmd": "dust .",
               "description": "Show disk usage in the current directory"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2018-04-18",
+            "downloads": 5065,
+            "license": "Apache-2.0",
+            "stars": 12861,
+            "contributors": 102,
+            "open_prs": 12,
+            "labels": []
+          }
         },
         "tre-command": {
           "description": "A modern alternative to `tree` with git/gitignore awareness",
@@ -209,7 +362,18 @@
             "tre"
           ],
           "version": "0.4.0",
-          "last_release": "2022-06-19"
+          "last_release": "2022-06-19",
+          "metrics": {
+            "first_release": "2020-11-17",
+            "downloads": 47,
+            "license": "MIT",
+            "stars": 1232,
+            "contributors": 4,
+            "open_prs": 7,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "ouch": {
           "description": "Painless compression and decompression for your terminal",
@@ -218,7 +382,16 @@
             "ouch"
           ],
           "version": "0.8.3",
-          "last_release": "2026-09-13"
+          "last_release": "2026-09-13",
+          "metrics": {
+            "first_release": "2021-03-24",
+            "downloads": 909,
+            "license": "MIT",
+            "stars": 3945,
+            "contributors": 72,
+            "open_prs": 27,
+            "labels": []
+          }
         },
         "kondo": {
           "description": "Cleans non-essential files from your software projects",
@@ -227,7 +400,16 @@
             "kondo"
           ],
           "version": "0.9.0",
-          "last_release": "2026-01-23"
+          "last_release": "2026-01-23",
+          "metrics": {
+            "first_release": "2020-01-27",
+            "downloads": 145,
+            "license": "MIT",
+            "stars": 2633,
+            "contributors": 43,
+            "open_prs": 18,
+            "labels": []
+          }
         },
         "yazi-cli": {
           "description": "Companion CLI for the Yazi terminal file manager",
@@ -242,7 +424,17 @@
             }
           ],
           "version": "26.5.6",
-          "last_release": "2026-05-05"
+          "last_release": "2026-05-05",
+          "metrics": {
+            "first_release": "2024-04-23",
+            "downloads": 496,
+            "license": "MIT",
+            "stars": 44266,
+            "contributors": 191,
+            "open_prs": 13,
+            "shared_repo": true,
+            "labels": []
+          }
         }
       }
     },
@@ -257,7 +449,16 @@
             "jql"
           ],
           "version": "9.0.6",
-          "last_release": "2026-12-07"
+          "last_release": "2026-12-07",
+          "metrics": {
+            "first_release": "2018-10-06",
+            "downloads": 7622,
+            "license": "MIT OR Apache-2.0",
+            "stars": 1697,
+            "contributors": 23,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "jaq": {
           "description": "A clone of jq — a JSON data processing tool",
@@ -266,7 +467,16 @@
             "jaq"
           ],
           "version": "3.2.0",
-          "last_release": "2026-11-19"
+          "last_release": "2026-11-19",
+          "metrics": {
+            "first_release": "2021-05-19",
+            "downloads": 2936,
+            "license": "MIT",
+            "stars": 3883,
+            "contributors": 40,
+            "open_prs": 6,
+            "labels": []
+          }
         },
         "qsv": {
           "description": "CSVs sliced, diced & analyzed — a blazing-fast data-wrangling toolkit",
@@ -275,7 +485,16 @@
             "qsv"
           ],
           "version": "16.1.0",
-          "last_release": "2026-02-15"
+          "last_release": "2026-02-15",
+          "metrics": {
+            "first_release": "2021-09-22",
+            "downloads": 127,
+            "license": "MIT OR Unlicense",
+            "stars": 3932,
+            "contributors": 100,
+            "open_prs": 4,
+            "labels": []
+          }
         },
         "xan": {
           "description": "The CSV magician — process CSV files from the command line",
@@ -284,7 +503,16 @@
             "xan"
           ],
           "version": "0.61.0",
-          "last_release": "2026-09-11"
+          "last_release": "2026-09-11",
+          "metrics": {
+            "first_release": "2024-02-07",
+            "downloads": 1173,
+            "license": "Unlicense OR MIT",
+            "stars": 4590,
+            "contributors": 68,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "sqlx-cli": {
           "description": "Command-line utility for SQLx — creates DBs, runs migrations, prepares offline data",
@@ -294,7 +522,16 @@
             "cargo-sqlx"
           ],
           "version": "0.9.1",
-          "last_release": "2026-11-18"
+          "last_release": "2026-11-18",
+          "metrics": {
+            "first_release": "2020-05-16",
+            "downloads": 822456,
+            "license": "MIT OR Apache-2.0",
+            "stars": 17890,
+            "contributors": 603,
+            "open_prs": 96,
+            "labels": []
+          }
         },
         "choose": {
           "description": "A human-friendly and fast alternative to `cut` and (sometimes) `awk`",
@@ -303,16 +540,25 @@
             "choose"
           ],
           "version": "1.3.7",
-          "last_release": "2025-08-26"
+          "last_release": "2025-08-26",
+          "metrics": {
+            "first_release": "2020-06-08",
+            "downloads": 705,
+            "license": "GPL-3.0-or-later",
+            "stars": 2302,
+            "contributors": 7,
+            "open_prs": 4,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "claude-limit-saver": {
           "description": "Compress LLM prompts and context locally to make Claude usage limits last longer",
           "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
           "execs": [
             "clsaver"
-          ],
-          "version": "0.2.0",
-          "last_release": "2026-12-21"
+          ]
         }
       }
     },
@@ -327,7 +573,16 @@
             "starship"
           ],
           "version": "1.28.1",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2019-05-23",
+            "downloads": 12535,
+            "license": "ISC",
+            "stars": 61357,
+            "contributors": 715,
+            "open_prs": 274,
+            "labels": []
+          }
         },
         "nu": {
           "description": "Nushell — a new type of shell where data is structured",
@@ -336,7 +591,16 @@
             "nu"
           ],
           "version": "0.118.0",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2019-05-16",
+            "downloads": 4370,
+            "license": "MIT",
+            "stars": 41386,
+            "contributors": 1063,
+            "open_prs": 73,
+            "labels": []
+          }
         },
         "zellij": {
           "description": "A terminal workspace with batteries included — multiplexer alternative to tmux",
@@ -344,8 +608,17 @@
           "execs": [
             "zellij"
           ],
-          "version": "0.46.1",
-          "last_release": "2026-11-24"
+          "version": "0.46.2",
+          "last_release": "2026-12-23",
+          "metrics": {
+            "first_release": "2021-02-10",
+            "downloads": 4114,
+            "license": "MIT",
+            "stars": 36802,
+            "contributors": 243,
+            "open_prs": 452,
+            "labels": []
+          }
         },
         "atuin": {
           "description": "Magical shell history — sync, search, and backup your shell history",
@@ -354,7 +627,16 @@
             "atuin"
           ],
           "version": "18.29.0",
-          "last_release": "2026-12-18"
+          "last_release": "2026-12-18",
+          "metrics": {
+            "first_release": "2021-02-13",
+            "downloads": 2205,
+            "license": "MIT",
+            "stars": 33087,
+            "contributors": 371,
+            "open_prs": 126,
+            "labels": []
+          }
         },
         "zoxide": {
           "description": "A smarter `cd` command — jump to frecent directories",
@@ -363,7 +645,16 @@
             "zoxide"
           ],
           "version": "0.11.0",
-          "last_release": "2026-12-03"
+          "last_release": "2026-12-03",
+          "metrics": {
+            "first_release": "2020-03-05",
+            "downloads": 6740,
+            "license": "MIT",
+            "stars": 41224,
+            "contributors": 123,
+            "open_prs": 72,
+            "labels": []
+          }
         },
         "skim": {
           "description": "Fuzzy finder in Rust — an alternative to fzf",
@@ -372,7 +663,16 @@
             "sk"
           ],
           "version": "5.9.0",
-          "last_release": "2026-10-27"
+          "last_release": "2026-10-27",
+          "metrics": {
+            "first_release": "2017-01-19",
+            "downloads": 92659,
+            "license": "MIT",
+            "stars": 7046,
+            "contributors": 117,
+            "open_prs": 4,
+            "labels": []
+          }
         },
         "pipr": {
           "description": "Interactive, shell-command editor with preview and safe execution",
@@ -381,7 +681,18 @@
             "pipr"
           ],
           "version": "0.1.0",
-          "last_release": "2025-05-03"
+          "last_release": "2025-05-03",
+          "metrics": {
+            "first_release": "2020-04-13",
+            "downloads": 11,
+            "license": "MIT",
+            "stars": 553,
+            "contributors": 4,
+            "open_prs": 3,
+            "labels": [
+              "Quiet"
+            ]
+          }
         }
       }
     },
@@ -406,7 +717,16 @@
               "cmd": "git diff | delta",
               "description": "View a highlighted diff"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2019-09-30",
+            "downloads": 5866,
+            "license": "MIT",
+            "stars": 33146,
+            "contributors": 183,
+            "open_prs": 185,
+            "labels": []
+          }
         },
         "gitui": {
           "description": "Blazing fast terminal-UI for git, written in Rust",
@@ -415,7 +735,16 @@
             "gitui"
           ],
           "version": "0.28.1",
-          "last_release": "2026-03-24"
+          "last_release": "2026-03-24",
+          "metrics": {
+            "first_release": "2020-03-24",
+            "downloads": 589,
+            "license": "MIT",
+            "stars": 22750,
+            "contributors": 150,
+            "open_prs": 128,
+            "labels": []
+          }
         },
         "onefetch": {
           "description": "Git repository summary on your terminal — languages, stats and commit info",
@@ -424,7 +753,16 @@
             "onefetch"
           ],
           "version": "3.5.0",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2018-11-13",
+            "downloads": 716,
+            "license": "MIT",
+            "stars": 12121,
+            "contributors": 177,
+            "open_prs": 29,
+            "labels": []
+          }
         },
         "jj-cli": {
           "description": "Jujutsu — a Git-compatible VCS that is both simple and powerful",
@@ -443,7 +781,16 @@
               "cmd": "jj status",
               "description": "Show the working-copy status in a Jujutsu repository"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2023-07-16",
+            "downloads": 16990,
+            "license": "Apache-2.0",
+            "stars": 32997,
+            "contributors": 419,
+            "open_prs": 453,
+            "labels": []
+          }
         },
         "git-cliff": {
           "description": "A highly customizable changelog generator that follows conventional commits",
@@ -452,7 +799,16 @@
             "git-cliff"
           ],
           "version": "2.14.2",
-          "last_release": "2026-09-18"
+          "last_release": "2026-09-18",
+          "metrics": {
+            "first_release": "2021-07-01",
+            "downloads": 16004,
+            "license": "MIT OR Apache-2.0",
+            "stars": 12503,
+            "contributors": 177,
+            "open_prs": 55,
+            "labels": []
+          }
         }
       }
     },
@@ -467,7 +823,16 @@
             "just"
           ],
           "version": "1.60.0",
-          "last_release": "2026-12-20"
+          "last_release": "2026-12-20",
+          "metrics": {
+            "first_release": "2016-10-23",
+            "downloads": 241998,
+            "license": "CC0-1.0",
+            "stars": 37189,
+            "contributors": 226,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "watchexec-cli": {
           "description": "Executes commands in response to file modifications",
@@ -486,7 +851,16 @@
               "cmd": "watchexec -- cargo check",
               "description": "Run cargo check when files change"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2021-05-08",
+            "downloads": 3624,
+            "license": "Apache-2.0",
+            "stars": 7434,
+            "contributors": 108,
+            "open_prs": 16,
+            "labels": []
+          }
         },
         "bacon": {
           "description": "A background Rust code checker — fast and low-friction",
@@ -495,7 +869,16 @@
             "bacon"
           ],
           "version": "3.27.0",
-          "last_release": "2026-12-12"
+          "last_release": "2026-12-12",
+          "metrics": {
+            "first_release": "2020-10-29",
+            "downloads": 35398,
+            "license": "AGPL-3.0",
+            "stars": 3490,
+            "contributors": 62,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "mask": {
           "description": "A CLI task runner defined by a simple markdown file",
@@ -504,7 +887,16 @@
             "mask"
           ],
           "version": "0.11.7",
-          "last_release": "2026-01-10"
+          "last_release": "2026-01-10",
+          "metrics": {
+            "first_release": "2019-07-11",
+            "downloads": 650,
+            "license": "MIT",
+            "stars": 1633,
+            "contributors": 18,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "sccache": {
           "description": "Shared compilation cache — a `ccache`-like compiler wrapper that avoids recompilation",
@@ -513,7 +905,16 @@
             "sccache"
           ],
           "version": "0.22.0",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2016-12-16",
+            "downloads": 53254,
+            "license": "Apache-2.0",
+            "stars": 8164,
+            "contributors": 366,
+            "open_prs": 110,
+            "labels": []
+          }
         }
       }
     },
@@ -538,7 +939,18 @@
             }
           ],
           "version": "0.1.0",
-          "last_release": "2025-10-15"
+          "last_release": "2025-10-15",
+          "metrics": {
+            "first_release": "2025-10-15",
+            "downloads": 1,
+            "license": "Apache-2.0",
+            "stars": 13,
+            "contributors": 4,
+            "open_prs": 1,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-edit": {
           "description": "Upgrade dependency versions and set package versions from the command line",
@@ -558,7 +970,16 @@
               "cmd": "cargo upgrade",
               "description": "Upgrade dependency requirements"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2015-11-21",
+            "downloads": 178060,
+            "license": "MIT OR Apache-2.0",
+            "stars": 3483,
+            "contributors": 96,
+            "open_prs": 5,
+            "labels": []
+          }
         },
         "cargo-expand": {
           "description": "Shows the result of macro expansion and `#[derive]` expansion",
@@ -567,7 +988,16 @@
             "cargo-expand"
           ],
           "version": "1.0.130",
-          "last_release": "2026-12-09"
+          "last_release": "2026-12-09",
+          "metrics": {
+            "first_release": "2016-06-05",
+            "downloads": 225568,
+            "license": "MIT OR Apache-2.0",
+            "stars": 3159,
+            "contributors": 15,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "cargo-outdated": {
           "description": "Displays when Rust dependencies are out of date",
@@ -576,7 +1006,16 @@
             "cargo-outdated"
           ],
           "version": "0.20.0",
-          "last_release": "2026-11-23"
+          "last_release": "2026-11-23",
+          "metrics": {
+            "first_release": "2015-11-04",
+            "downloads": 25780,
+            "license": "MIT",
+            "stars": 1434,
+            "contributors": 74,
+            "open_prs": 2,
+            "labels": []
+          }
         },
         "cargo-afl": {
           "description": "Fuzz Rust programs with AFL++ to find crashes and security bugs",
@@ -595,7 +1034,16 @@
             }
           ],
           "version": "0.19.2",
-          "last_release": "2026-12-05"
+          "last_release": "2026-12-05",
+          "metrics": {
+            "first_release": "2023-03-27",
+            "downloads": 16230,
+            "license": "Apache-2.0",
+            "stars": 1869,
+            "contributors": 47,
+            "open_prs": 2,
+            "labels": []
+          }
         },
         "cargo-audit": {
           "description": "Audit `Cargo.lock` for crates with security vulnerabilities",
@@ -604,7 +1052,16 @@
             "cargo-audit"
           ],
           "version": "0.23.0",
-          "last_release": "2026-11-10"
+          "last_release": "2026-11-10",
+          "metrics": {
+            "first_release": "2017-02-07",
+            "downloads": 2017094,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 2018,
+            "contributors": 137,
+            "open_prs": 23,
+            "labels": []
+          }
         },
         "cargo-deny": {
           "description": "Lint your dependencies: licenses, bans, advisories, sources",
@@ -613,7 +1070,16 @@
             "cargo-deny"
           ],
           "version": "0.22.3",
-          "last_release": "2026-12-03"
+          "last_release": "2026-12-03",
+          "metrics": {
+            "first_release": "2019-05-13",
+            "downloads": 1394141,
+            "license": "MIT OR Apache-2.0",
+            "stars": 2541,
+            "contributors": 97,
+            "open_prs": 8,
+            "labels": []
+          }
         },
         "cargo-udeps": {
           "description": "Find unused dependencies in your Cargo.toml",
@@ -622,7 +1088,16 @@
             "cargo-udeps"
           ],
           "version": "0.1.61",
-          "last_release": "2026-04-29"
+          "last_release": "2026-04-29",
+          "metrics": {
+            "first_release": "2019-08-30",
+            "downloads": 20715,
+            "license": "MIT OR Apache-2.0",
+            "stars": 2159,
+            "contributors": 37,
+            "open_prs": 9,
+            "labels": []
+          }
         },
         "cargo-nextest": {
           "description": "A test runner for Rust with parallel execution and test profiles",
@@ -641,7 +1116,16 @@
               "cmd": "cargo nextest run",
               "description": "Run the Rust test suite"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2022-02-13",
+            "downloads": 819348,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 3473,
+            "contributors": 113,
+            "open_prs": 32,
+            "labels": []
+          }
         },
         "cargo-mutants": {
           "description": "Find gaps in test suites by injecting mutations and checking whether tests catch them",
@@ -656,7 +1140,16 @@
             }
           ],
           "version": "27.1.0",
-          "last_release": "2026-06-02"
+          "last_release": "2026-06-02",
+          "metrics": {
+            "first_release": "2021-10-25",
+            "downloads": 350121,
+            "license": "MIT",
+            "stars": 1452,
+            "contributors": 35,
+            "open_prs": 15,
+            "labels": []
+          }
         },
         "cargo-make": {
           "description": "Rust task runner and build tool — supports tasks, dependencies, and conditions",
@@ -666,7 +1159,18 @@
             "makers"
           ],
           "version": "0.37.24",
-          "last_release": "2025-01-18"
+          "last_release": "2025-01-18",
+          "metrics": {
+            "first_release": "2017-06-23",
+            "downloads": 78688,
+            "license": "Apache-2.0",
+            "stars": 2968,
+            "contributors": 79,
+            "open_prs": 27,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-release": {
           "description": "Cargo subcommand for smoothly releasing a new version of your crate",
@@ -675,7 +1179,16 @@
             "cargo-release"
           ],
           "version": "1.1.7",
-          "last_release": "2026-10-21"
+          "last_release": "2026-10-21",
+          "metrics": {
+            "first_release": "2016-03-09",
+            "downloads": 6885,
+            "license": "MIT OR Apache-2.0",
+            "stars": 1607,
+            "contributors": 72,
+            "open_prs": 12,
+            "labels": []
+          }
         },
         "cargo-tarpaulin": {
           "description": "A code coverage tool for Rust projects",
@@ -684,7 +1197,16 @@
             "cargo-tarpaulin"
           ],
           "version": "0.39.0",
-          "last_release": "2026-12-20"
+          "last_release": "2026-12-20",
+          "metrics": {
+            "first_release": "2017-05-08",
+            "downloads": 100706,
+            "license": "MIT OR Apache-2.0",
+            "stars": 3029,
+            "contributors": 120,
+            "open_prs": 7,
+            "labels": []
+          }
         },
         "cargo-generate": {
           "description": "A developer tool to help you get up and running quickly with a new Rust project",
@@ -693,7 +1215,16 @@
             "cargo-generate"
           ],
           "version": "0.26.1",
-          "last_release": "2026-12-08"
+          "last_release": "2026-12-08",
+          "metrics": {
+            "first_release": "2018-05-29",
+            "downloads": 112855,
+            "license": "MIT OR Apache-2.0",
+            "stars": 2503,
+            "contributors": 124,
+            "open_prs": 5,
+            "labels": []
+          }
         },
         "cargo-gpu": {
           "description": "Compile Rust GPU shaders to SPIR-V and manage the experimental rust-gpu toolchain",
@@ -712,7 +1243,16 @@
             }
           ],
           "version": "0.11.0",
-          "last_release": "2026-10-13"
+          "last_release": "2026-10-13",
+          "metrics": {
+            "first_release": "2024-01-17",
+            "downloads": 470,
+            "license": "MIT OR Apache-2.0",
+            "stars": 3483,
+            "contributors": 100,
+            "open_prs": 33,
+            "labels": []
+          }
         },
         "cargo-pgrx": {
           "description": "Create, test, and package PostgreSQL extensions written in Rust",
@@ -735,7 +1275,16 @@
             }
           ],
           "version": "0.20.1",
-          "last_release": "2026-11-22"
+          "last_release": "2026-11-22",
+          "metrics": {
+            "first_release": "2023-04-17",
+            "downloads": 287822,
+            "license": "MIT",
+            "stars": 4867,
+            "contributors": 147,
+            "open_prs": 14,
+            "labels": []
+          }
         },
         "cargo-binstall": {
           "description": "Install prebuilt Rust binaries without having to compile from source",
@@ -744,7 +1293,16 @@
             "cargo-binstall"
           ],
           "version": "1.31.0",
-          "last_release": "2026-12-20"
+          "last_release": "2026-12-20",
+          "metrics": {
+            "first_release": "2020-12-14",
+            "downloads": 69258,
+            "license": "GPL-3.0-only",
+            "stars": 3029,
+            "contributors": 96,
+            "open_prs": 22,
+            "labels": []
+          }
         },
         "cargo-update": {
           "description": "Cargo subcommand for checking and applying updates to installed executables",
@@ -753,7 +1311,16 @@
             "cargo-install-update"
           ],
           "version": "22.1.7",
-          "last_release": "2026-12-07"
+          "last_release": "2026-12-07",
+          "metrics": {
+            "first_release": "2016-10-29",
+            "downloads": 38163,
+            "license": "MIT",
+            "stars": 1624,
+            "contributors": 38,
+            "open_prs": 2,
+            "labels": []
+          }
         },
         "cargo-cache": {
           "description": "Manage cargo cache (`~/.cargo/`), print sizes and remove directories",
@@ -762,7 +1329,18 @@
             "cargo-cache"
           ],
           "version": "0.8.3",
-          "last_release": "2022-09-11"
+          "last_release": "2022-09-11",
+          "metrics": {
+            "first_release": "2018-10-17",
+            "downloads": 14208,
+            "license": "MIT OR Apache-2.0",
+            "stars": 1001,
+            "contributors": 8,
+            "open_prs": 3,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-bloat": {
           "description": "Find out what takes most of the space in your executable",
@@ -771,7 +1349,18 @@
             "cargo-bloat"
           ],
           "version": "0.12.1",
-          "last_release": "2024-05-10"
+          "last_release": "2024-05-10",
+          "metrics": {
+            "first_release": "2018-01-11",
+            "downloads": 22776,
+            "license": "MIT",
+            "stars": 2784,
+            "contributors": 21,
+            "open_prs": 4,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-hack": {
           "description": "A cargo subcommand for testing feature flag combinations",
@@ -780,7 +1369,16 @@
             "cargo-hack"
           ],
           "version": "0.6.48",
-          "last_release": "2026-12-09"
+          "last_release": "2026-12-09",
+          "metrics": {
+            "first_release": "2019-10-30",
+            "downloads": 82249,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 891,
+            "contributors": 17,
+            "open_prs": 13,
+            "labels": []
+          }
         },
         "cargo-llvm-cov": {
           "description": "Cargo subcommand to easily use LLVM source-based code coverage",
@@ -799,7 +1397,16 @@
               "cmd": "cargo llvm-cov",
               "description": "Measure Rust test coverage"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2021-01-22",
+            "downloads": 872794,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 1518,
+            "contributors": 56,
+            "open_prs": 10,
+            "labels": []
+          }
         },
         "flamegraph": {
           "description": "Easy flamegraphs for Rust projects and anything else, without Perl or pipes",
@@ -809,7 +1416,16 @@
             "flamegraph"
           ],
           "version": "0.6.15",
-          "last_release": "2026-11-02"
+          "last_release": "2026-11-02",
+          "metrics": {
+            "first_release": "2019-03-07",
+            "downloads": 15209,
+            "license": "MIT OR Apache-2.0",
+            "stars": 6090,
+            "contributors": 100,
+            "open_prs": 6,
+            "labels": []
+          }
         },
         "cargo-msrv": {
           "description": "Find the Minimum Supported Rust Version for your project",
@@ -818,7 +1434,16 @@
             "cargo-msrv"
           ],
           "version": "0.19.6",
-          "last_release": "2026-10-21"
+          "last_release": "2026-10-21",
+          "metrics": {
+            "first_release": "2019-10-02",
+            "downloads": 11329,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 1264,
+            "contributors": 42,
+            "open_prs": 11,
+            "labels": []
+          }
         },
         "cargo-semver-checks": {
           "description": "Scan your Rust crate for semver violations",
@@ -827,7 +1452,16 @@
             "cargo-semver-checks"
           ],
           "version": "0.52.0",
-          "last_release": "2026-12-02"
+          "last_release": "2026-12-02",
+          "metrics": {
+            "first_release": "2022-07-13",
+            "downloads": 79121,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 1717,
+            "contributors": 87,
+            "open_prs": 31,
+            "labels": []
+          }
         },
         "cargo-chef": {
           "description": "A cargo-subcommand to speed up Rust Docker builds using Docker layer caching",
@@ -835,8 +1469,17 @@
           "execs": [
             "cargo-chef"
           ],
-          "version": "0.1.78",
-          "last_release": "2026-08-12"
+          "version": "0.1.79",
+          "last_release": "2026-12-22",
+          "metrics": {
+            "first_release": "2020-10-23",
+            "downloads": 664953,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 2777,
+            "contributors": 68,
+            "open_prs": 17,
+            "labels": []
+          }
         },
         "cargo-modules": {
           "description": "A cargo plugin for showing a tree-like overview of a crate's modules",
@@ -845,7 +1488,16 @@
             "cargo-modules"
           ],
           "version": "0.28.0",
-          "last_release": "2026-10-18"
+          "last_release": "2026-10-18",
+          "metrics": {
+            "first_release": "2016-06-25",
+            "downloads": 7281,
+            "license": "MPL-2.0",
+            "stars": 1300,
+            "contributors": 27,
+            "open_prs": 6,
+            "labels": []
+          }
         },
         "cargo-info": {
           "description": "Show crate information from the terminal, pulled from crates.io",
@@ -854,7 +1506,15 @@
             "cargo-info"
           ],
           "version": "0.7.7",
-          "last_release": "2024-09-06"
+          "last_release": "2024-09-06",
+          "metrics": {
+            "first_release": "2016-05-10",
+            "downloads": 240,
+            "license": "Apache-2.0 OR MIT",
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-auditable": {
           "description": "Make production Rust binaries auditable — embed dep info into the binary",
@@ -863,7 +1523,16 @@
             "cargo-auditable"
           ],
           "version": "0.7.8",
-          "last_release": "2026-11-25"
+          "last_release": "2026-11-25",
+          "metrics": {
+            "first_release": "2022-07-31",
+            "downloads": 371488,
+            "license": "MIT OR Apache-2.0",
+            "stars": 896,
+            "contributors": 22,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "cargo-bundle": {
           "description": "Wrap Rust executables in OS-specific app bundles",
@@ -872,7 +1541,16 @@
             "cargo-bundle"
           ],
           "version": "0.12.0",
-          "last_release": "2026-09-20"
+          "last_release": "2026-09-20",
+          "metrics": {
+            "first_release": "2016-03-22",
+            "downloads": 9550,
+            "license": "MIT OR Apache-2.0",
+            "stars": 1391,
+            "contributors": 45,
+            "open_prs": 7,
+            "labels": []
+          }
         },
         "cargo-deadlinks": {
           "description": "Cargo subcommand for checking your `cargo doc` output for broken links",
@@ -882,7 +1560,18 @@
             "deadlinks"
           ],
           "version": "0.8.1",
-          "last_release": "2021-10-13"
+          "last_release": "2021-10-13",
+          "metrics": {
+            "first_release": "2016-03-25",
+            "downloads": 2584,
+            "license": "MIT OR Apache-2.0",
+            "stars": 158,
+            "contributors": 13,
+            "open_prs": 1,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-dist": {
           "description": "Shippable application packaging for Rust — prebuilt binary distribution",
@@ -891,7 +1580,16 @@
             "dist"
           ],
           "version": "0.34.0",
-          "last_release": "2026-11-02"
+          "last_release": "2026-11-02",
+          "metrics": {
+            "first_release": "2022-09-16",
+            "downloads": 6913,
+            "license": "MIT OR Apache-2.0",
+            "stars": 2169,
+            "contributors": 91,
+            "open_prs": 49,
+            "labels": []
+          }
         },
         "cargo-machete": {
           "description": "Find and remove unused dependencies in your `Cargo.toml`",
@@ -900,7 +1598,16 @@
             "cargo-machete"
           ],
           "version": "0.10.1",
-          "last_release": "2026-11-16"
+          "last_release": "2026-11-16",
+          "metrics": {
+            "first_release": "2021-11-13",
+            "downloads": 258457,
+            "license": "MIT",
+            "stars": 1429,
+            "contributors": 42,
+            "open_prs": 6,
+            "labels": []
+          }
         },
         "cargo-sort": {
           "description": "Check that tables and items in `Cargo.toml` are lexically sorted",
@@ -909,7 +1616,16 @@
             "cargo-sort"
           ],
           "version": "2.1.5",
-          "last_release": "2026-11-19"
+          "last_release": "2026-11-19",
+          "metrics": {
+            "first_release": "2021-05-10",
+            "downloads": 58151,
+            "license": "MIT OR Apache-2.0",
+            "stars": 296,
+            "contributors": 20,
+            "open_prs": 5,
+            "labels": []
+          }
         },
         "cargo-sweep": {
           "description": "A cargo subcommand for cleaning unused build files created by Cargo",
@@ -918,7 +1634,18 @@
             "cargo-sweep"
           ],
           "version": "0.8.0",
-          "last_release": "2025-10-11"
+          "last_release": "2025-10-11",
+          "metrics": {
+            "first_release": "2018-11-09",
+            "downloads": 57835,
+            "license": "MIT",
+            "stars": 1024,
+            "contributors": 28,
+            "open_prs": 2,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-zigbuild": {
           "description": "Cross-compile Rust projects using Zig as the linker",
@@ -937,7 +1664,16 @@
             }
           ],
           "version": "0.25.1",
-          "last_release": "2026-12-19"
+          "last_release": "2026-12-19",
+          "metrics": {
+            "first_release": "2022-02-16",
+            "downloads": 702231,
+            "license": "MIT",
+            "stars": 2759,
+            "contributors": 53,
+            "open_prs": 3,
+            "labels": []
+          }
         },
         "cargo-workspaces": {
           "description": "A tool for managing cargo workspaces and their crates",
@@ -947,7 +1683,18 @@
             "cargo-ws"
           ],
           "version": "0.4.2",
-          "last_release": "2025-12-03"
+          "last_release": "2025-12-03",
+          "metrics": {
+            "first_release": "2020-04-12",
+            "downloads": 7066,
+            "license": "MIT",
+            "stars": 607,
+            "contributors": 37,
+            "open_prs": 4,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "cargo-vet": {
           "description": "Track and share human dependency audits for Rust supply-chain review",
@@ -970,7 +1717,16 @@
             }
           ],
           "version": "0.10.5",
-          "last_release": "2026-12-11"
+          "last_release": "2026-12-11",
+          "metrics": {
+            "first_release": "2022-03-14",
+            "downloads": 97037,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 1025,
+            "contributors": 35,
+            "open_prs": 36,
+            "labels": []
+          }
         }
       }
     },
@@ -985,7 +1741,16 @@
             "mdbook"
           ],
           "version": "0.5.4",
-          "last_release": "2026-07-06"
+          "last_release": "2026-07-06",
+          "metrics": {
+            "first_release": "2015-08-06",
+            "downloads": 1490196,
+            "license": "MPL-2.0",
+            "stars": 22418,
+            "contributors": 388,
+            "open_prs": 77,
+            "labels": []
+          }
         },
         "mdbook-mermaid": {
           "description": "A preprocessor for mdbook that renders Mermaid diagrams",
@@ -994,7 +1759,16 @@
             "mdbook-mermaid"
           ],
           "version": "0.17.1",
-          "last_release": "2026-08-14"
+          "last_release": "2026-08-14",
+          "metrics": {
+            "first_release": "2019-07-10",
+            "downloads": 42202,
+            "license": "MPL-2.0",
+            "stars": 456,
+            "contributors": 12,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "mdbook-linkcheck": {
           "description": "A backend for mdbook that validates links",
@@ -1003,7 +1777,18 @@
             "mdbook-linkcheck"
           ],
           "version": "0.7.7",
-          "last_release": "2022-10-03"
+          "last_release": "2022-10-03",
+          "metrics": {
+            "first_release": "2018-01-25",
+            "downloads": 11430,
+            "license": "MIT",
+            "stars": 170,
+            "contributors": 12,
+            "open_prs": 7,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "typst-cli": {
           "description": "A new markup-based typesetting system for the sciences",
@@ -1022,7 +1807,16 @@
               "cmd": "typst compile document.typ",
               "description": "Compile a Typst document to PDF"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2023-10-21",
+            "downloads": 5482,
+            "license": "Apache-2.0",
+            "stars": 58048,
+            "contributors": 482,
+            "open_prs": 68,
+            "labels": []
+          }
         },
         "presenterm": {
           "description": "A markdown terminal slideshow tool",
@@ -1031,7 +1825,16 @@
             "presenterm"
           ],
           "version": "0.16.1",
-          "last_release": "2026-02-20"
+          "last_release": "2026-02-20",
+          "metrics": {
+            "first_release": "2023-10-08",
+            "downloads": 204,
+            "license": "BSD-2-Clause",
+            "stars": 9043,
+            "contributors": 72,
+            "open_prs": 9,
+            "labels": []
+          }
         },
         "lychee": {
           "description": "Check links in Markdown, HTML, local files, and websites",
@@ -1054,7 +1857,16 @@
             }
           ],
           "version": "0.24.2",
-          "last_release": "2026-05-01"
+          "last_release": "2026-05-01",
+          "metrics": {
+            "first_release": "2020-08-04",
+            "downloads": 13829,
+            "license": "Apache-2.0 OR MIT",
+            "stars": 4235,
+            "contributors": 128,
+            "open_prs": 27,
+            "labels": []
+          }
         }
       }
     },
@@ -1069,7 +1881,18 @@
             "bandwhich"
           ],
           "version": "0.23.1",
-          "last_release": "2024-10-08"
+          "last_release": "2024-10-08",
+          "metrics": {
+            "first_release": "2019-12-30",
+            "downloads": 430,
+            "license": "MIT",
+            "stars": 12189,
+            "contributors": 54,
+            "open_prs": 25,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "gping": {
           "description": "Ping, but with a graph",
@@ -1078,7 +1901,16 @@
             "gping"
           ],
           "version": "1.21.0",
-          "last_release": "2026-08-31"
+          "last_release": "2026-08-31",
+          "metrics": {
+            "first_release": "2020-11-13",
+            "downloads": 443,
+            "license": "MIT",
+            "stars": 12786,
+            "contributors": 73,
+            "open_prs": 12,
+            "labels": []
+          }
         },
         "oha": {
           "description": "HTTP load generator with a TUI, inspired by rakyll/hey",
@@ -1087,7 +1919,16 @@
             "oha"
           ],
           "version": "1.17.0",
-          "last_release": "2026-11-14"
+          "last_release": "2026-11-14",
+          "metrics": {
+            "first_release": "2020-03-08",
+            "downloads": 4518,
+            "license": "MIT",
+            "stars": 10825,
+            "contributors": 64,
+            "open_prs": 20,
+            "labels": []
+          }
         },
         "xh": {
           "description": "A friendly and fast tool for sending HTTP requests — HTTPie clone in Rust",
@@ -1102,7 +1943,16 @@
               "cmd": "xh GET https://httpbin.org/get",
               "description": "Use an explicit HTTPS URL; cargo install provides xh, not an xhs alias"
             }
-          ]
+          ],
+          "metrics": {
+            "first_release": "2021-02-12",
+            "downloads": 1066,
+            "license": "MIT",
+            "stars": 8330,
+            "contributors": 56,
+            "open_prs": 5,
+            "labels": []
+          }
         },
         "speedtest-rs": {
           "description": "Speedtest.net testing utility implemented in Rust",
@@ -1111,7 +1961,18 @@
             "speedtest-rs"
           ],
           "version": "0.2.0",
-          "last_release": "2024-07-28"
+          "last_release": "2024-07-28",
+          "metrics": {
+            "first_release": "2015-11-19",
+            "downloads": 114,
+            "license": "MIT OR Apache-2.0",
+            "stars": 172,
+            "contributors": 11,
+            "open_prs": 10,
+            "labels": [
+              "Quiet"
+            ]
+          }
         },
         "trippy": {
           "description": "Trace network routes and measure per-hop latency and packet loss",
@@ -1130,7 +1991,18 @@
             }
           ],
           "version": "0.13.0",
-          "last_release": "2025-05-05"
+          "last_release": "2025-05-05",
+          "metrics": {
+            "first_release": "2022-03-28",
+            "downloads": 1141,
+            "license": "Apache-2.0",
+            "stars": 8287,
+            "contributors": 24,
+            "open_prs": 28,
+            "labels": [
+              "Quiet"
+            ]
+          }
         }
       }
     },
@@ -1145,7 +2017,16 @@
             "btm"
           ],
           "version": "0.15.0",
-          "last_release": "2026-11-01"
+          "last_release": "2026-11-01",
+          "metrics": {
+            "first_release": "2019-09-17",
+            "downloads": 2637,
+            "license": "MIT",
+            "stars": 14454,
+            "contributors": 99,
+            "open_prs": 7,
+            "labels": []
+          }
         },
         "procs": {
           "description": "A modern replacement for `ps` written in Rust",
@@ -1154,7 +2035,16 @@
             "procs"
           ],
           "version": "0.14.12",
-          "last_release": "2026-06-25"
+          "last_release": "2026-06-25",
+          "metrics": {
+            "first_release": "2019-01-29",
+            "downloads": 1374,
+            "license": "MIT",
+            "stars": 6334,
+            "contributors": 65,
+            "open_prs": 34,
+            "labels": []
+          }
         }
       }
     },
@@ -1169,7 +2059,16 @@
             "feroxbuster"
           ],
           "version": "2.14.0",
-          "last_release": "2026-11-12"
+          "last_release": "2026-11-12",
+          "metrics": {
+            "first_release": "2020-10-02",
+            "downloads": 2538,
+            "license": "MIT",
+            "stars": 8245,
+            "contributors": 49,
+            "open_prs": 13,
+            "labels": []
+          }
         },
         "rustscan": {
           "description": "The modern port scanner — fast and extensible with a scripting engine",
@@ -1178,7 +2077,18 @@
             "rustscan"
           ],
           "version": "2.4.1",
-          "last_release": "2025-02-23"
+          "last_release": "2025-02-23",
+          "metrics": {
+            "first_release": "2020-07-22",
+            "downloads": 3383,
+            "license": "GPL-3.0-only",
+            "stars": 21003,
+            "contributors": 111,
+            "open_prs": 0,
+            "labels": [
+              "Quiet"
+            ]
+          }
         }
       }
     },
@@ -1193,7 +2103,16 @@
             "bob"
           ],
           "version": "4.3.0",
-          "last_release": "2026-10-30"
+          "last_release": "2026-10-30",
+          "metrics": {
+            "first_release": "2022-12-02",
+            "downloads": 3718,
+            "license": "MIT",
+            "stars": 2160,
+            "contributors": 46,
+            "open_prs": 0,
+            "labels": []
+          }
         },
         "topgrade": {
           "description": "Upgrade all the things — a unified upgrade runner for many package managers",
@@ -1202,7 +2121,16 @@
             "topgrade"
           ],
           "version": "18.0.0",
-          "last_release": "2026-12-06"
+          "last_release": "2026-12-06",
+          "metrics": {
+            "first_release": "2018-06-03",
+            "downloads": 3800,
+            "license": "GPL-3.0-or-later",
+            "stars": 4944,
+            "contributors": 338,
+            "open_prs": 50,
+            "labels": []
+          }
         }
       }
     },
@@ -1217,7 +2145,16 @@
             "oxipng"
           ],
           "version": "10.2.1",
-          "last_release": "2026-09-02"
+          "last_release": "2026-09-02",
+          "metrics": {
+            "first_release": "2016-03-03",
+            "downloads": 325689,
+            "license": "MIT",
+            "stars": 4395,
+            "contributors": 63,
+            "open_prs": 16,
+            "labels": []
+          }
         },
         "pastel": {
           "description": "A command-line tool to generate, analyze, convert and manipulate colors",
@@ -1226,7 +2163,16 @@
             "pastel"
           ],
           "version": "0.12.0",
-          "last_release": "2026-02-14"
+          "last_release": "2026-02-14",
+          "metrics": {
+            "first_release": "2019-08-25",
+            "downloads": 27203,
+            "license": "MIT OR Apache-2.0",
+            "stars": 6682,
+            "contributors": 51,
+            "open_prs": 23,
+            "labels": []
+          }
         }
       }
     }
